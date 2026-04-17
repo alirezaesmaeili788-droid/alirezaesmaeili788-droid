@@ -1,16 +1,69 @@
-## Hi there 👋
+# Hi, I'm Alireza 👋
 
-<!--
-**alirezaesmaeili788-droid/alirezaesmaeili788-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student at FH Technikum Wien  
+💻 Interested in software development, web technologies and databases  
+🚀 Currently building practical projects to strengthen my developer portfolio
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+**Programming Languages**
+
+C • Python • C++ • C# • JavaScript
+
+**Web Development**
+
+HTML • CSS • Bootstrap • PHP
+
+**Databases**
+
+MySQL • Oracle Database
+
+**Tools & Other Skills**
+
+Git • Adobe Photoshop • Adobe Illustrator • Video Editing
+
+---
+
+## 📚 Current Focus
+
+I am currently expanding my practical experience in:
+
+- Web application development
+- JavaScript-based interactive features
+- Database-driven applications
+- Clean and structured project implementation
+
+---
+
+## 💼 Practical Experience
+
+Experience creating web applications using:
+
+- HTML
+- CSS
+- Bootstrap
+- PHP
+- JavaScript
+
+including form processing and interactive functionality.
+
+Also completed programming exercises in:
+
+C • C++ • Python
+
+to strengthen algorithmic thinking and software fundamentals.
+
+---
+
+## 🌐 Portfolio
+
+alirezaesmaeili788-droid.github.io/alirezaesmaeili.github.io
+
+---
+
+## 📫 Contact
+
+Email: alirezaesmaeili788@gmail.com
+Location: Vienna, Austria
